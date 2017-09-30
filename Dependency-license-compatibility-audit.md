@@ -46,7 +46,7 @@ jfxtras-common-8.0-r5.jar  [Source](https://mvnrepository.com/artifact/org.jfxtr
 jfxtras-labs-samples-8.0-r6-20160701.060717-1.jar  [Source](https://github.com/JFXtras/jfxtras-labs-samples)  
 
 ## European Union Public License version 1.1 (EUPL 1.1)
-Licensing conflict.
+Licensing conflict.  
 "This is a free software license. By itself, it has a copyleft comparable to the GPL's, and incompatible with it."
 EUPL allows relicensing to GPL version 3, because there is a way to relicense to the CeCILL v2, and the CeCILL v2 gives a way to relicense to any version of the GNU GPL.
 
