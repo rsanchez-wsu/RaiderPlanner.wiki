@@ -1,5 +1,4 @@
 # Dependencies:  
-* AppleJavaExtensions.jar  
 * commons-validator-1.6.jar  
 * guava-21.0.jar  
 * hamcrest-all-1.3.jar  
