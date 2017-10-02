@@ -1,3 +1,5 @@
+This page documents the licenses of dependencies and library components used in RaiderPlanner to allow the project team to eliminate incompatibilities.  The issue driving this work is [#10](https://github.com/rsanchez-wsu/RaiderPlanner/issues/10).
+
 # Dependencies:  
 * commons-validator-1.6.jar  
 * guava-21.0.jar  
