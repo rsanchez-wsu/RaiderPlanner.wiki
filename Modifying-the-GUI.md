@@ -5,7 +5,7 @@ Please make sure to upload before and after screenshots to your pull request and
 
 ## Things to keep in mind
 1. Only make GUI changes that will benefit the user directly. Don't add or change something unnecessarily.
-2. Animations should be added if they make sense in their respective context. Don't overdo animations because they look cool.
+2. Animations should be added if they make sense in their respective contexts. Don't overdo animations because they look cool.
 3. Keep the GUI as clean and simple as possible. Remember, you are not the user.
 4. Make the GUI as if you were writing it for a child. Everything should be self-explanatory.
 5. Use relative sizing as much as possible, and avoid absolute sizing. Different people have different screens, after all.
