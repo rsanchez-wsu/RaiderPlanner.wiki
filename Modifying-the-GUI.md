@@ -1,5 +1,8 @@
 # How to make a good GUI
 
+## Creating issues and pull requests.
+Please make sure to upload before and after screenshots to your pull request and your issues if possible. You may be able to use photo editing tools to show what it would look like afterwards (such as GIMP).
+
 ## Things to keep in mind
 1. Only make GUI changes that will benefit the user directly. Don't add or change something unnecessarily.
 2. Animations should be added if they make sense in their respective context. Don't overdo animations because they look cool.
