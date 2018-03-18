@@ -78,7 +78,7 @@ Only once phase 2 has been completed can the database designer’s move on to Ph
 To clarify, the goal of the third phase is to create a relational schema that will be implemented in our DBMS. In this process, the designers will not only create a relational model but will also have to normalize the relational model they create up to BCNF. If certain relations cannot be normalized up to be BCNF then 3NF will be accepted. The goal of normalization is to eradicate data redundancy and to prevent anomalies. This wiki page will not dive into the process of normalizing a database; however, here is a [link](http://www.techtud.com/computer-science-and-information-technology/database-management-system/database-design) to a course that covers normalization. 
 
 ### Relational Model Diagram 
-
+![](https://github.com/natcrossman/RaiderPlanner/blob/master/docs/images/RMD.jpg)
 
 **In summation**, the outcome of this phase will be a _relational schema normalized_ up to BCNF. Additionally, the database designers will create a relational diagram and document the normalization process. This means that the database designers will justify why each relation is normalized and how they went about this process. For example, each relation should have a list of all functional dependencies, prime and nonprime attributes, F closure, minimal closure, and all candidate keys. All of these above-mentioned things are needed in order to normalize a relational schema properly. The above-mentioned [link](http://www.techtud.com/computer-science-and-information-technology/database-management-system/database-design) explain these concepts.
 
