@@ -7,7 +7,7 @@ A **Database** is simply a collection of interconnected and related data; wherea
 
 **Figure 1:**
 
-![F1](https://github.com/natcrossman/RaiderPlanner/blob/master/RaiderPlanner.wiki/sdsdasd.PNG)
+![F1](https://github.com/natcrossman/RaiderPlanner/blob/master/docs/images/Phases.PNG)
 
 
 
@@ -32,7 +32,7 @@ By doing this approach the database designers will be able to better understand 
 
 **Figure 2:**
 
-![f2](https://github.com/natcrossman/RaiderPlanner/blob/master/RaiderPlanner.wiki/dsfsdfdsacxzvv.png)
+![f2](https://github.com/natcrossman/RaiderPlanner/blob/master/docs/images/TypesUsedEERD.png)
 
 
 Things that will need to be considered while creating this data model are as follows:
@@ -65,7 +65,7 @@ Below is an example of an EER diagram that depicts key classes and the data that
 
 **Figure 3:**
 
-![](https://github.com/natcrossman/RaiderPlanner/blob/master/RaiderPlanner.wiki/Untitled%20Diagram(1).jpg)
+![](https://github.com/natcrossman/RaiderPlanner/blob/master/docs/images/EERD.jpg)
 
 
 
