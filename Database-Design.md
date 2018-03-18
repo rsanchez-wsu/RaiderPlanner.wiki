@@ -65,7 +65,7 @@ Below is an example of an EER diagram that depicts key classes and the data that
 
 **Figure 3:**
 
-![](https://github.com/natcrossman/RaiderPlanner/blob/master/RaiderPlanner.wiki/Untitled%20Diagram.jpg)
+![](https://github.com/natcrossman/RaiderPlanner/blob/master/RaiderPlanner.wiki/Untitled%20Diagram(1).jpg)
 
 
 
