@@ -88,6 +88,11 @@ The last phase can only be started once all other phases have been completed suc
 
 In summation, this is the final phase of creating our relational database and all the previous steps lead to this final step. The outcome of this phase is a functioning relational database with all requirements and queries created. This means once this phase is done we can start writing JDBC code to get, insert, and update our relations in our database.
 
+- Create relational database
+- Create necessary indexes
+- Implement Queries
+- Implement Complex Queries
+- Implement Triggers
 
 
 
