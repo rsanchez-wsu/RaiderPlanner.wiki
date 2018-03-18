@@ -7,6 +7,7 @@ A **Database** is simply a collection of interconnected and related data; wherea
 
 **Figure 1:**
 
+![F1](https://github.com/natcrossman/RaiderPlanner/blob/master/RaiderPlanner.wiki/sdsdasd.PNG)
 
 
 
@@ -31,6 +32,7 @@ By doing this approach the database designers will be able to better understand 
 
 **Figure 2:**
 
+![f2](https://github.com/natcrossman/RaiderPlanner/blob/master/RaiderPlanner.wiki/dsfsdfdsacxzvv.png)
 
 
 Things that will need to be considered while creating this data model are as follows:
@@ -63,6 +65,8 @@ Below is an example of an EER diagram that depicts key classes and the data that
 
 **Figure 3:**
 
+![](https://github.com/natcrossman/RaiderPlanner/blob/master/RaiderPlanner.wiki/sads.jpg)
+
 
 
 **In summation**, the outcome of this phase will be an _EER diagram_, or some other _data modeling diagram_, that completely encapsulates all the requirements of our system.
@@ -72,6 +76,9 @@ Below is an example of an EER diagram that depicts key classes and the data that
 Only once phase 2 has been completed can the database designer’s move on to Phase 3. In this phase the goal is to take the EER diagram or the other data modeling diagram potentially used and migrate it to the relational model. This process is called the logical design or data modeling mapping. 
 
 To clarify, the goal of the third phase is to create a relational schema that will be implemented in our DBMS. In this process, the designers will not only create a relational model but will also have to normalize the relational model they create up to BCNF. If certain relations cannot be normalized up to be BCNF then 3NF will be accepted. The goal of normalization is to eradicate data redundancy and to prevent anomalies. This wiki page will not dive into the process of normalizing a database; however, here is a [link](http://www.techtud.com/computer-science-and-information-technology/database-management-system/database-design) to a course that covers normalization. 
+
+### Relational Model Diagram 
+
 
 **In summation**, the outcome of this phase will be a _relational schema normalized_ up to BCNF. Additionally, the database designers will create a relational diagram and document the normalization process. This means that the database designers will justify why each relation is normalized and how they went about this process. For example, each relation should have a list of all functional dependencies, prime and nonprime attributes, F closure, minimal closure, and all candidate keys. All of these above-mentioned things are needed in order to normalize a relational schema properly. The above-mentioned [link](http://www.techtud.com/computer-science-and-information-technology/database-management-system/database-design) explain these concepts.
 
