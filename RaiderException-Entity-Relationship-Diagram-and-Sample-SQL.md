@@ -40,6 +40,6 @@ String insert = "INSERT <tableName> (<Column1>, <Column2>, ...) VALUES (<Value1>
 ```
 Where tableName is the Exceptions table, ColumnN is the attribute that is defined, and ValueN is the details of the exception that was thrown. 
 ```
-DatabaseTools.SqlQuery(insert, <DB ConnectionString);
+DatabaseTools.SqlQuery(insert, <DB ConnectionString>);
 ```
 
