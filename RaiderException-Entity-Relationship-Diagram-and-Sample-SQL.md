@@ -31,7 +31,7 @@ FROM Exceptions;
 /*Get all the Exceptions that were thrown from file not found errors.*/
 SELECT ExID
 FROM Exceptions
-WHERE message LIKE '%file%not%found';
+WHERE message LIKE '%file%not%found%';
 ```
 ## Java Implementation
 Below are the lines needed to insert the exceptions into the Exceptions table.
