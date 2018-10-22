@@ -33,13 +33,4 @@ SELECT ExID
 FROM Exceptions
 WHERE message LIKE '%file%not%found%';
 ```
-## Java Implementation
-Below are the lines needed to insert the exceptions into the Exceptions table.
-```
-String insert = "INSERT <tableName> (<Column1>, <Column2>, ...) VALUES (<Value1>, <Value2>, ...);
-```
-Where tableName is the Exceptions table, ColumnN is the attribute that is defined, and ValueN is the details of the exception that was thrown. 
-```
-DatabaseTools.SqlQuery(insert, <DB ConnectionString>);
-```
 
