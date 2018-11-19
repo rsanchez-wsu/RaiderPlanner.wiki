@@ -1,4 +1,5 @@
 This page documents the licenses of dependencies and library components used in RaiderPlanner to allow the project team to eliminate incompatibilities.  The issue driving this work is [#10](https://github.com/rsanchez-wsu/RaiderPlanner/issues/10).
+This page has been updated on 11/18/2018 with new dependencies. The issue driving this update is [#415](https://github.com/rsanchez-wsu/RaiderPlanner/issues/415)
 
 # Dependencies:  
 * commons-validator-1.6.jar  
@@ -19,7 +20,13 @@ This page documents the licenses of dependencies and library components used in 
 * testfx-junit-4.0.6-alpha.jar
 * testfx-junit5-4.0.6-alpha.jar
 * testfx-legacy-4.0.6-alpha.jar
-
+* biweekly-0.6.1.jar
+* junit-vintage-engine-5.3.1.jar
+* junit-platform-runner-1.0.1.jar
+* junit-jupiter-api-5.0.1.jar
+* junit-jupiter-engine-5.0.1.jar
+* vinnie-2.0.1.jar
+* apache.derby-10.14.1.0.jar
 
 # Licenses:
 
@@ -30,7 +37,8 @@ No license conflict
 ### Dependencies under this license
 guava-21.0.jar  [Source](https://mvnrepository.com/artifact/com.google.guava/guava/21.0)  
 jfoenix.jar  [Source](http://www.jfoenix.com/)  
-commons-validator-1.6.jar  [Source](https://mvnrepository.com/artifact/commons-validator/commons-validator/1.6)  
+commons-validator-1.6.jar  [Source](https://mvnrepository.com/artifact/commons-validator/commons-validator/1.6) 
+apache.derby-10.14.1.0.jar [Source](https://mvnrepository.com/artifact/org.apache.derby/derby/10.14.2.0) 
 
 ## BSD 2-clause
 No license conflict
@@ -68,5 +76,24 @@ Licensing conflict
 ### Dependencies under this license
 junit-4.12.jar  [Source](https://mvnrepository.com/artifact/junit/junit/4.12)  
 hamcrest-junit-2.0.0.0.0.jar  [Source](https://mvnrepository.com/artifact/org.hamcrest/hamcrest-junit/2.0.0.0)  
+
+
+## Eclipse Public License version 2.0 (EPL 2.0)
+Licensing conflict  
+"the Contributor must accompany the Program with a statement that the Source Code for the Program is available under this Agreement, and informs Recipients how to obtain it in a reasonable manner on or through a medium customarily used for software exchange" [Source](https://www.eclipse.org/legal/eplfaq.php#USEINANOTHER)  
+
+### Dependencies under this license
+junit-vintage-engine-5.3.1.jar [Source](https://mvnrepository.com/artifact/org.junit.vintage/junit-vintage-engine/5.3.1)
+junit-platform-runner.1.0.1.jar [Source](https://mvnrepository.com/artifact/org.junit.platform/junit-platform-runner/1.3.1)
+junit-jupiter-api-5.0.1.jar [Source](https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-api/5.0.1)
+junit-jupiter-engine-5.0.1.jar [Source](https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-engine/5.0.1)
+
+## MIT License
+Licensing conflict
+"Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so" [Source](https://github.com/mangstadt/vinnie/blob/master/LICENSES)
+
+### Dependencies under this license
+vinnie-2.0.1.jar [Source](https://github.com/mangstadt/vinnie)
 
 
