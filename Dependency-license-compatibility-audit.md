@@ -36,7 +36,9 @@ No license conflict
 
 ### Dependencies under this license
 guava-21.0.jar  [Source](https://mvnrepository.com/artifact/com.google.guava/guava/21.0)  
+
 jfoenix.jar  [Source](http://www.jfoenix.com/)  
+
 commons-validator-1.6.jar  [Source](https://mvnrepository.com/artifact/commons-validator/commons-validator/1.6) 
 
 apache.derby-10.14.1.0.jar [Source](https://mvnrepository.com/artifact/org.apache.derby/derby/10.14.2.0) 
@@ -99,5 +101,11 @@ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
 
 ### Dependencies under this license
 vinnie-2.0.1.jar [Source](https://github.com/mangstadt/vinnie)
+
+## Open Source Initiative 
+"Redistribution and use in source and binary forms, with or without modification, are permitted" [Source](https://opensource.org/licenses/bsd-license.php)
+
+### Dependencies under this license
+biweekly-0.6.1.jar [Source](https://mvnrepository.com/artifact/net.sf.biweekly/biweekly/0.6.1)
 
 
