@@ -37,7 +37,8 @@ No license conflict
 ### Dependencies under this license
 guava-21.0.jar  [Source](https://mvnrepository.com/artifact/com.google.guava/guava/21.0)  
 jfoenix.jar  [Source](http://www.jfoenix.com/)  
-commons-validator-1.6.jar  [Source](https://mvnrepository.com/artifact/commons-validator/commons-validator/1.6) 
+commons-validator-1.6.jar  [Source](https://mvnrepository.com/artifact/commons-validator/commons-validator/1.6)
+ 
 apache.derby-10.14.1.0.jar [Source](https://mvnrepository.com/artifact/org.apache.derby/derby/10.14.2.0) 
 
 ## BSD 2-clause
@@ -84,8 +85,11 @@ Licensing conflict
 
 ### Dependencies under this license
 junit-vintage-engine-5.3.1.jar [Source](https://mvnrepository.com/artifact/org.junit.vintage/junit-vintage-engine/5.3.1)
+
 junit-platform-runner.1.0.1.jar [Source](https://mvnrepository.com/artifact/org.junit.platform/junit-platform-runner/1.3.1)
+
 junit-jupiter-api-5.0.1.jar [Source](https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-api/5.0.1)
+
 junit-jupiter-engine-5.0.1.jar [Source](https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-engine/5.0.1)
 
 ## MIT License
