@@ -115,7 +115,7 @@ How to Delete a Profile
 3. Click OK
 
 ***
-**Navigation Menu Item 7: Chat** - This is an instant messaging system. Once you get a connection can start chatting, If the person you are chatting with is on line it is just like instant messaging, if not the message will be waiting for that individual when they log in. 
+**Navigation Menu Item 7: Chat** - This is an instant messaging system. Once you get a connection you can start chatting, If the person you are chatting with is on line it is just like instant messaging, if not the message will be waiting for that individual when they log in. 
 
 How to Use Chat
 1. Click on it and the chat window pops up. 
