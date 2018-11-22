@@ -96,7 +96,7 @@ junit-jupiter-api-5.0.1.jar [Source](https://mvnrepository.com/artifact/org.juni
 junit-jupiter-engine-5.0.1.jar [Source](https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-engine/5.0.1)
 
 ## MIT License
-No license conflict
+No license conflict. 
 "MIT License is a free license software that grants the user the right to copy, modify, share, etc the software that is licensed under it; therefore, users are free to make changes to the software as they see fit."
 [Source](https://opensource.org/licenses/MIT)
 
