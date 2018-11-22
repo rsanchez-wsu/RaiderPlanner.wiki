@@ -26,7 +26,7 @@ This page has been updated on 11/18/2018 with new dependencies. The issue drivin
 * junit-jupiter-api-5.0.1.jar
 * junit-jupiter-engine-5.0.1.jar
 * vinnie-2.0.1.jar
-* apache.derby-10.14.1.0.jar
+* apache-derby-10.14.1.0.jar
 
 # Licenses:
 
