@@ -57,6 +57,7 @@ jfxtras-agenda-8.0-r5.jar  [Source](https://mvnrepository.com/artifact/org.jfxtr
 jfxtras-controls-8.0-r5.jar  [Source](https://mvnrepository.com/artifact/org.jfxtras/jfxtras-controls/8.0-r5)  
 jfxtras-common-8.0-r5.jar  [Source](https://mvnrepository.com/artifact/org.jfxtras/jfxtras-common/8.0-r5)  
 jfxtras-labs-samples-8.0-r6-20160701.060717-1.jar  [Source](https://github.com/JFXtras/jfxtras-labs-samples)  
+biweekly-0.6.1.jar [Source](https://mvnrepository.com/artifact/net.sf.biweekly/biweekly/0.6.1)
 
 ## European Union Public License version 1.1 (EUPL 1.1)
 Licensing conflict.  
@@ -83,7 +84,7 @@ hamcrest-junit-2.0.0.0.0.jar  [Source](https://mvnrepository.com/artifact/org.ha
 
 ## Eclipse Public License version 2.0 (EPL 2.0)
 Licensing conflict  
-"the Contributor must accompany the Program with a statement that the Source Code for the Program is available under this Agreement, and informs Recipients how to obtain it in a reasonable manner on or through a medium customarily used for software exchange" [Source](https://www.eclipse.org/legal/eplfaq.php#USEINANOTHER)  
+"EPL 2.0 is only compatible with GPL if the user releases a code and designates GNU GPL version 2 or later as a secondary license, that provides explicit compatibility with those GPL versions for that code. It is basically the same as having a dual license."
 
 ### Dependencies under this license
 junit-vintage-engine-5.3.1.jar [Source](https://mvnrepository.com/artifact/org.junit.vintage/junit-vintage-engine/5.3.1)
@@ -95,17 +96,13 @@ junit-jupiter-api-5.0.1.jar [Source](https://mvnrepository.com/artifact/org.juni
 junit-jupiter-engine-5.0.1.jar [Source](https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-engine/5.0.1)
 
 ## MIT License
-Licensing conflict
-"Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so" [Source](https://github.com/mangstadt/vinnie/blob/master/LICENSES)
+No license conflict
+"MIT License is a free license software that grants the user the right to copy, modify, share, etc the software that is licensed under it; therefore, users are free to make changes to the software as they see fit."
+[Source](https://opensource.org/licenses/MIT)
 
 ### Dependencies under this license
 vinnie-2.0.1.jar [Source](https://github.com/mangstadt/vinnie)
 
-## Open Source Initiative 
-"Redistribution and use in source and binary forms, with or without modification, are permitted" [Source](https://opensource.org/licenses/bsd-license.php)
 
-### Dependencies under this license
-biweekly-0.6.1.jar [Source](https://mvnrepository.com/artifact/net.sf.biweekly/biweekly/0.6.1)
 
 
