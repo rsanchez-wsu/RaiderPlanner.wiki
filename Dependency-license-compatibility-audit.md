@@ -84,7 +84,7 @@ hamcrest-junit-2.0.0.0.0.jar  [Source](https://mvnrepository.com/artifact/org.ha
 
 ## Eclipse Public License version 2.0 (EPL 2.0)
 Licensing conflict  
-"EPL 2.0 is only compatible with GPL if the user releases a code and designates GNU GPL version 2 or later as a secondary license, that provides explicit compatibility with those GPL versions for that code. It is basically the same as having a dual license."
+"EPL 2.0 is only compatible with GPL if the user releases a code and designates GNU GPL version 2 or later as a secondary license, that provides explicit compatibility with those GPL versions for that code. It is basically the same as having a dual license." [Source](https://www.eclipse.org/legal/epl-2.0/faq.php#h.fn86eyf5mvhs)
 
 ### Dependencies under this license
 junit-vintage-engine-5.3.1.jar [Source](https://mvnrepository.com/artifact/org.junit.vintage/junit-vintage-engine/5.3.1)
