@@ -1,4 +1,4 @@
-# Implementation
+# RaiderException Implementation
 
 When deciding when to implement the custom RaiderException, a thorough assessment of each class is necessary. For example, in the Main Controller, there are many instances of `IOException`, `FileNotFoundException`, and the general `Exception` being caught. RaiderException aims to log exceptions that occur more frequently in the application that way a more detailed error message can be delivered to the user and the developers.
 
@@ -19,4 +19,6 @@ catch (Exception e) {
 }
 ```
 
-For MainController.java, it would be useful to replace the generic Exceptions with RaiderException because nearly all catch blocks have a general Exception being caught. This makes it easier to replace exceptions with RaiderException because instead of throwing a general exception that provides no information to the user, RaiderException can log the error and provide a more useful message to its users and developers.
+For MainController.java, it would be useful to replace the generic Exceptions with RaiderException because nearly all catch blocks have a general Exception being caught.
+
+When the generic exception is caught, that means that _any_ exception can be caught in that statement and the developers may want to handle different exceptions differently. This makes it easier to replace exceptions with RaiderException because instead of throwing a general exception that provides no information to the user, RaiderException can log the error and provide a more useful message to its users and developers.
